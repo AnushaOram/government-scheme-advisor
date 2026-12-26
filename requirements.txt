@@ -1,0 +1,41 @@
+
+# -----------------------------------
+# STREAMLIT APPLICATION
+# -----------------------------------
+streamlit
+
+# -----------------------------------
+# LANGCHAIN CORE
+# -----------------------------------
+langchain
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+
+# -----------------------------------
+# GOOGLE GEMINI INTEGRATION
+# -----------------------------------
+langchain-google-genai
+
+# -----------------------------------
+# PDF PROCESSING
+# -----------------------------------
+pypdf
+
+# -----------------------------------
+# EMBEDDING MODEL
+# -----------------------------------
+sentence-transformers
+transformers
+torch
+
+# -----------------------------------
+# VECTOR DATABASE
+# -----------------------------------
+faiss-cpu
+numpy
+
+# -----------------------------------
+# ENVIRONMENT VARIABLES
+# -----------------------------------
+python-dotenv

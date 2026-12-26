@@ -1,0 +1,13 @@
+Lib/
+Scripts/
+Include/
+share/
+etc/
+pyvenv.cfg
+
+.env
+__pycache__/
+*.py[cod]
+
+Schems.pdf
+faiss_index/
